@@ -1,0 +1,305 @@
+/* Form Container */
+.add-menu-container, .add-stock-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  /* Header Form */
+  .add-menu-header, .add-stock-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #F9E8E8;
+  }
+  
+  .add-menu-header h1, .add-stock-header h1 {
+    color: #984F4F;
+    font-size: 28px;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  
+  /* Tombol Kembali */
+  .back-button {
+    padding: 10px 20px;
+    background-color: #F9E8E8;
+    color: #984F4F;
+    border: 2px solid #FFE6E6;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+  }
+  
+  .back-button:hover {
+    background-color: #FFE6E6;
+    transform: translateY(-2px);
+  }
+  
+  .back-icon {
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  /* Form Container */
+  .menu-form-container, .stock-form-container {
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(152, 79, 79, 0.1);
+    border: 2px solid #F9E8E8;
+  }
+  
+  /* Section Form */
+  .form-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #F9E8E8;
+  }
+  
+  .form-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+  
+  .form-section-title {
+    color: #984F4F;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .form-section-title .icon {
+    font-size: 24px;
+  }
+  
+  /* Form Groups */
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+    font-size: 16px;
+  }
+  
+  .form-input, .form-select, .form-textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #F9E8E8;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #f9f9f9;
+    transition: all 0.3s;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .form-input:focus, .form-select:focus, .form-textarea:focus {
+    outline: none;
+    border-color: #984F4F;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(152, 79, 79, 0.1);
+  }
+  
+  .form-textarea {
+    min-height: 100px;
+    resize: vertical;
+  }
+  
+  .form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .form-help {
+    display: block;
+    margin-top: 5px;
+    font-size: 14px;
+    color: #666;
+  }
+  
+  /* Ingredients Container */
+  .ingredients-container {
+    background-color: #F9E8E8;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+  }
+  
+  .ingredient-item {
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #FFE6E6;
+  }
+  
+  .ingredient-row {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+  }
+  
+  .add-ingredient-btn {
+    padding: 10px 20px;
+    background-color: #F9E8E8;
+    color: #984F4F;
+    border: 2px solid #FFE6E6;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .add-ingredient-btn:hover {
+    background-color: #FFE6E6;
+    transform: translateY(-2px);
+  }
+  
+  .remove-ingredient-btn {
+    background: none;
+    border: none;
+    color: #dc3545;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0 10px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+  }
+  
+  /* Form Actions */
+  .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #F9E8E8;
+  }
+  
+  .cancel-btn, .save-btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 120px;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+  }
+  
+  .cancel-btn {
+    background-color: #f0f0f0;
+    color: #666;
+    border: 2px solid #e0e0e0;
+  }
+  
+  .cancel-btn:hover {
+    background-color: #e0e0e0;
+    transform: translateY(-2px);
+  }
+  
+  .save-btn {
+    background-color: #F3963F;
+    color: white;
+    border: 2px solid #F3963F;
+  }
+  
+  .save-btn:hover {
+    background-color: #e68935;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(243, 150, 63, 0.3);
+  }
+  
+  /* Loading */
+  .loading {
+    text-align: center;
+    padding: 50px;
+    font-size: 18px;
+    color: #984F4F;
+  }
+  
+  /* Responsive Design untuk Form */
+  @media (max-width: 768px) {
+    .add-menu-container, .add-stock-container {
+      padding: 15px;
+    }
+    
+    .add-menu-header, .add-stock-header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 15px;
+    }
+    
+    .back-button {
+      align-self: flex-start;
+    }
+    
+    .menu-form-container, .stock-form-container {
+      padding: 20px;
+    }
+    
+    .form-row {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+    
+    .ingredient-row {
+      flex-direction: column;
+      gap: 10px;
+    }
+    
+    .form-actions {
+      flex-direction: column;
+    }
+    
+    .cancel-btn, .save-btn {
+      width: 100%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .add-menu-header h1, .add-stock-header h1 {
+      font-size: 24px;
+    }
+    
+    .form-section-title {
+      font-size: 18px;
+    }
+    
+    .menu-form-container, .stock-form-container {
+      padding: 15px;
+    }
+    
+    .form-input, .form-select, .form-textarea {
+      padding: 10px 12px;
+      font-size: 15px;
+    }
+  }
