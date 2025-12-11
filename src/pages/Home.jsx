@@ -13,7 +13,6 @@ const Home = () => {
       {
         id: 1,
         noPesanan: '#COFF-001',
-        pelanggan: 'Budi Santoso',
         items: [
           { name: 'Espresso', quantity: 1, price: 25000 },
           { name: 'Croissant', quantity: 1, price: 20000 }
@@ -25,7 +24,6 @@ const Home = () => {
       {
         id: 2,
         noPesanan: '#COFF-002',
-        pelanggan: 'Sari Dewi',
         items: [
           { name: 'Latte', quantity: 2, price: 30000 }
         ],
@@ -36,7 +34,6 @@ const Home = () => {
       {
         id: 3,
         noPesanan: '#COFF-003',
-        pelanggan: 'Andi Wijaya',
         items: [
           { name: 'Cold Brew', quantity: 1, price: 28000 },
           { name: 'Sandwich', quantity: 1, price: 47000 }
@@ -92,7 +89,6 @@ const Home = () => {
         <thead>
           <tr>
             <th>No. Pesanan</th>
-            <th>Pelanggan</th>
             <th>Items</th>
             <th>Total</th>
             <th>Status</th>
@@ -104,7 +100,6 @@ const Home = () => {
           {dashboardData.pesananHariIni.map((order) => (
             <tr key={order.id}>
               <td>{order.noPesanan}</td>
-              <td>{order.pelanggan}</td>
               <td>{order.items.map(item => item.name).join(', ')}</td>
               <td>{formatCurrency(order.total)}</td>
               <td>
@@ -136,7 +131,6 @@ const Home = () => {
             </div>
             <div className="modal-body">
               <div className="order-info">
-                <p><strong>Pelanggan:</strong> {selectedOrder.pelanggan}</p>
                 <p><strong>Tipe:</strong> {selectedOrder.tipe}</p>
                 <p><strong>Status:</strong> {selectedOrder.status}</p>
               </div>
